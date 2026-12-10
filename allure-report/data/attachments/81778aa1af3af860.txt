@@ -1,0 +1,19 @@
+Customer Number Found in Table: Customer-00000002141
+Complete customer Row:
+	
+	
+Sale Now
+	
+Sales
+	
+Customer-00000002141
+	
+Infosys
+	
+Qedge234
+	
+787566556
+	
+88976787654
+	
+Rp 0.00

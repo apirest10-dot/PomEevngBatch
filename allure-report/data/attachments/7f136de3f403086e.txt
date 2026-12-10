@@ -1,0 +1,24 @@
+Supplier Number Found in Table: Supplier-00000002861
+Complete Supplier Row:
+	
+	
+Purchase Now
+	
+Purchases
+	
+Stock Items
+	
+Supplier-00000002861
+	
+ABC Tech5
+	
+John
+	
+7654325
+	
+7654327
+	
+Rp 0.00
+	
+No
+Complete Supplier Row:

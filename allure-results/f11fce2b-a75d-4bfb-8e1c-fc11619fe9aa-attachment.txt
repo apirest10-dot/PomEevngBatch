@@ -1,0 +1,19 @@
+Customer Number Found in Table: Customer-00000002142
+Complete customer Row:
+	
+	
+Sale Now
+	
+Sales
+	
+Customer-00000002142
+	
+TcsSystem
+	
+Qedge23674
+	
+787566556
+	
+889767654
+	
+Rp 0.00

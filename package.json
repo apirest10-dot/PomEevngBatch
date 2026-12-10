@@ -1,0 +1,28 @@
+{
+  "name": "erp_framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "Single-data": "npx playwright test tests/SingleData.spec.ts",
+    "Using-Jsonfile": "npx playwright test tests/MultipleDataUsingJson.spec.ts",
+    "test:allure": "npx allure generate allure-results --clean -o allure-report && npx allure open allure-report",
+    "Using-Excelfile": "npx playwright test tests/MultipleDataUsingExcel.spec.ts",
+    "All-Tests":"npx playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.16.0",
+    "dotenv": "^18.0.10"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "xlsx": "^0.18.5"
+  }
+}

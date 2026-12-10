@@ -1,0 +1,25 @@
+http://webapp.qedgetech.com/
+Supplier Number Found in Table: Supplier-00000002751
+Complete Supplier Row:
+	
+	
+Purchase Now
+	
+Purchases
+	
+Stock Items
+	
+Supplier-00000002751
+	
+ABC
+	
+098766
+	
+9876554
+	
+9876554
+	
+Rp 0.00
+	
+No
+Complete Supplier Row:

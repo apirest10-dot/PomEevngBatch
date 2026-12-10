@@ -1,0 +1,20 @@
+Customer Number Found in Table: Customer-00000002152
+Complete Customer Row:
+	
+	
+Sale Now
+	
+Sales
+	
+Customer-00000002152
+	
+Infotech2
+	
+QedgeTech
+	
+876565566
+	
+4354546
+	
+Rp 0.00
+Complete Customer Row:
