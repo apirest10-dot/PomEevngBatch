@@ -3,10 +3,10 @@ test.describe('Erp Modules Inventory',()=>{
     //test supplier module
     test('Validate Supplier',async({supplierpage})=>{
         await supplierpage.addSupplier(
-            'Rahul',
-            'Hyd1',
-            'Ameerpet',
-            'India',
+            'Ranga',
+            'Hyd21',
+            'Ameerpet2',
+            'India3457',
             'Qedge',
             '987654875654',
             'Test@gmail.com',
